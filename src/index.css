@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    background: #1C1C1C;
+    padding: 3em 6em;
+    font-family: Inter, sans-serif;
+}
+
+.root {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 2.5em 3.125em;
+}
+
+.card {
+    background: #23252C;
+    padding: 2.5em 6.5em;
+}
+
+.inner-card {
+    background: #1A1B21;
+    border-radius: 0.625em;
+}
+
+.card:nth-child(3) .inner-card,
+.card:nth-child(4) .inner-card {
+    background-color: #F5F5F5;
+}
+
+.info-image {
+    width: 100%;
+    height: auto;
+    border-radius: 0.625em 0.625em 0 0;
+}
+
+.card-container {
+    padding: 0 2.25em 1.6875em;
+}
+
+.card-container.center {
+    padding: 1.5em 2.25em 2.0625em;
+    text-align: center;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #F5F5F5;
+}
+
+h2 {
+    font-size: 1.5625rem;
+}
+
+.card:nth-child(3) h2,
+.card:nth-child(4) h2 {
+    color: #2B283A;
+}
+
+h3 {
+    margin: 0.625em 0;
+    color: #F3BF99;
+    font-weight: 400;
+    font-size: 0.8rem;
+}
+
+p a {
+    font-size: 0.64rem;
+    line-height: 150%;
+    color: #F5F5F5;
+    text-decoration: none;
+}
+
+.card:nth-child(3) p a,
+.card:nth-child(4) p a {
+    color: #4A4E74;
+}
+
+.buttons {
+    display: flex;
+    gap: 1em;
+    justify-content: center;
+}
+
+.buttons a {
+    margin-top: 1em;
+    display: flex;
+    width: 50%;
+    box-shadow: 0px 1px 2px 0px #0000000D;
+    gap: 0.5em;
+    padding: 0.5625em 1.125em;
+    justify-content: center;
+    align-items: center;
+    background: #5093E2;
+    color: white;
+    text-decoration: none;
+    border-radius: 0.375em;
+}
+
+.buttons a.email {
+    background: white;
+    color: #374151;
+    border: 1px solid #D1D5DB;
+}
+
+.card:nth-child(even) .buttons a.linkedin {
+    display: none;
+}
+
+.card:nth-child(even) .buttons a.email {
+    width: 100%;
+}
+
+.card-title {
+    color: #F5F5F5;
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 150%;
+    letter-spacing: 0%;
+    margin: 0 0 0.3125em;
+}
+
+.card:nth-child(3) .card-title,
+.card:nth-child(4) .card-title {
+    color: #2B283A;
+}
+
+.card-text {
+    color: #DCDCDC;
+    font-size: 0.64rem;
+    line-height: 150%;
+    letter-spacing: 0%;
+}
+
+.card:nth-child(3) .card-text,
+.card:nth-child(4) .card-text {
+    color: #4A4E74;
+}
+
+footer {
+    margin-top: 0.375em;
+    background-color: #161619;
+    border-radius: 0 0 0.625em 0.625em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5em;
+    padding: 1.25em;
+}
+
+.card:nth-child(odd) .different-style {
+    display: none;
+}
+
+.card:nth-child(3) footer,
+.card:nth-child(4) footer {
+    background-color: #D5D4D8;
+}
